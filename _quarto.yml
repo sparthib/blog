@@ -25,7 +25,9 @@ website:
       - awards.qmd
 format:
   html:
-    theme: journal
+    theme:
+      light: theme-light.scss
+      dark: theme-dark.scss
     css: styles.css
     toc: true
 
