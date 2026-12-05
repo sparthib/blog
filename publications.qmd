@@ -3,10 +3,19 @@ title: "Publications"
 ---
 
 
+### Transcript quantification using context-aware MAPQ modeling
+**Parthiban S**, Hicks SC.  
+*bioRxiv.* 2026. [https://doi.org/10.64898/2026.10.26.761703](https://doi.org/10.64898/2026.10.26.761703)
+
+### Dynamic Changes in mRNA Isoform Usage During Human Retinal Organoid Development
+Keuthan CJ\*, **Parthiban S**\*, Chang YY, Shan X, Chang X, Yan E, Cavalier S, Timp W, Hicks SC, Zack DJ.  
+*Genome Biology.* 2026. [https://doi.org/10.1186/s13059-026-04354-x](https://doi.org/10.1186/s13059-026-04354-x)  
+<sub>\* Co-first authors</sub>
+
 ### Influence of Alzheimer's Disease Related Neuropathology on Local Microenvironment Gene Expression in the Human Inferior Temporal Cortex
-Sang Ho Kwon, **Sowmya Parthiban**, Madhavi Tippani, Heena R. Divecha, Nicholas J. Eagles, Jashandeep S. Lobana, Stephen R. Williams, Michelle Mak, Rahul A. Bharadwaj, Joel E. Kleinman, Thomas M. Hyde, Stephanie C. Page, Stephanie C. Hicks, Keri Martinowich, Kristen R. Maynard, and Leonardo Collado-Torres.
+Kwon SH, **Parthiban S**, Tippani M, Divecha HR, Eagles NJ, Lobana JS, Williams SR, Mak M, Bharadwaj RA, Kleinman JE, Hyde TM, Page SC, Hicks SC, Martinowich K, Maynard KR, Collado-Torres L.  
 *GEN Biotechnology.* Oct 2023, 399-417. [http://doi.org/10.1089/genbio.2023.0019](http://doi.org/10.1089/genbio.2023.0019)
 
 ### Differentiation of Progressive Disease from Pseudoprogression Using 3D PCASL and DSC Perfusion MRI in Patients with Glioblastoma
-Manning P, Daghighi S, Rajaratnam MK, **Sowmya Parthiban**, Bahrami N, Dale AM, Bolar D, Piccioni DE, McDonald CR, Farid N.  
+Manning P, Daghighi S, Rajaratnam MK, **Parthiban S**, Bahrami N, Dale AM, Bolar D, Piccioni DE, McDonald CR, Farid N.  
 *J Neurooncol.* May 2020; 147(3):681-690. [https://doi.org/10.1007/s11060-020-03475-y](https://doi.org/10.1007/s11060-020-03475-y)

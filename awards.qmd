@@ -1,0 +1,27 @@
+---
+title: "Awards & Leadership"
+---
+
+## Awards
+
+### Posit 2025 Opportunity Scholar
+
+*August 2025*\
+- Full conference scholarship for contributors to the R community.
+
+### BIO 2025 BioConnect Student Program
+
+*June 2025*\
+- $4,000 award; competitive program on life-science careers and generative AI in biotech.
+
+## Leadership & Service
+
+### Leadership Team, R-Ladies Baltimore
+
+*2021 – Present*\
+- Organize data science tutorials and career panels for underrepresented groups in tech, drawing 100+ attendees per session.
+
+### Bioconductor
+
+*2021 – 2025*\
+- Code of Conduct Secretary (2023–2025) and Board Member (2021–2023) of the Bioconductor open-source R project for genomic data analysis.

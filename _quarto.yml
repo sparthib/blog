@@ -22,6 +22,7 @@ website:
       - teaching.qmd
       - talks_and_posters.qmd
       - publications.qmd
+      - awards.qmd
 format:
   html:
     theme: journal

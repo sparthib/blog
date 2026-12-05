@@ -4,6 +4,9 @@ title: "Teaching Experience"
 
 **Johns Hopkins Bloomberg School of Public Health** | *August 2023 – Present*
 
+### Lead Teaching Assistant, Analysis of Multilevel and Longitudinal Data
+- Teach lab sections of ~30 students on multilevel and mixed-effects modeling of longitudinal data in R.
+
 ### Teaching Assistant, Artificial Intelligence for Improved Patient Outcomes
 - Supported instruction in a course exploring applications of AI in healthcare, including predictive modeling, clinical decision support, and patient outcome optimization.
 
