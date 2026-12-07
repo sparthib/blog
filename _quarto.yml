@@ -5,9 +5,10 @@ project:
     - CNAME
 
 website:
-  title: ""
+  title: "Sowmya Parthiban"
   site-url: https://www.sowmya-parthiban.com
-  description: "Welcome!"
+  description: "Biostatistics PhD candidate working on long-read transcriptomics and statistical methods for genomics."
+  favicon: favicon.png
   
   navbar:
     right:
